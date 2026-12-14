@@ -4,6 +4,10 @@ class Leaf < Formula
   version "0.5.1"
   license "MIT OR Apache-2.0"
 
+  deprecate! date: "2026-12-14",
+             because: "is archived: Leaf became Flower, whose app is `flower` and edits documents in a terminal too",
+             replacement_cask: "flower-editor"
+
   on_macos do
     on_arm do
       url "https://github.com/diaryx-org/leaf/releases/download/v0.5.1/leaf-macos-arm64.tar.gz"

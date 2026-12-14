@@ -4,6 +4,10 @@ class Flower < Formula
   version "0.6.4"
   license "MIT OR Apache-2.0"
 
+  deprecate! date: "2026-12-14",
+             because: "is archived: Flower's app is `flower` now, and edits documents in a terminal too",
+             replacement_cask: "flower-editor"
+
   on_macos do
     on_arm do
       url "https://github.com/diaryx-org/flower/releases/download/v0.6.4/flower-macos-arm64.tar.gz"

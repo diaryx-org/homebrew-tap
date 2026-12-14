@@ -7,6 +7,10 @@ cask "leaf-editor" do
   desc "Caret-based rich-text editor for Markdown, Djot, and HTML documents"
   homepage "https://github.com/diaryx-org/leaf"
 
+  deprecate! date: "2026-12-14",
+             because: "is archived: Leaf became Flower",
+             replacement_cask: "flower-editor"
+
   depends_on arch: :arm64
   depends_on macos: :ventura
 
