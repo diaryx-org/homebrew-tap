@@ -1,28 +1,28 @@
 class Fig < Formula
   desc "Parse, edit, and convert config files while preserving comments. Supports JSON, YAML, TOML, and more."
   homepage "https://github.com/diaryx-org/fig"
-  version "7.1.0"
+  version "7.1.1"
   license "MIT OR Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/diaryx-org/fig/releases/download/v7.1.0/fig-macos-arm64.tar.gz"
-      sha256 "b9253deafc4137265b6076eddfd0566ec3b7d79f56d35559c330aa356b65c6aa"
+      url "https://github.com/diaryx-org/fig/releases/download/v7.1.1/fig-macos-arm64.tar.gz"
+      sha256 "52de4d0242756a589878c96f0e02bd0b3575e3a63206cac3c4ebb515cab1f91f"
     end
     on_intel do
-      url "https://github.com/diaryx-org/fig/releases/download/v7.1.0/fig-macos-x86_64.tar.gz"
-      sha256 "75f3adfcae4d0198babe74714a60d80736fde39fd51af8aed57f4445153f96ed"
+      url "https://github.com/diaryx-org/fig/releases/download/v7.1.1/fig-macos-x86_64.tar.gz"
+      sha256 "d5e8739116c7cdd51ed49f16f48584a2f0bd99ddfd0f0436f84dd08511bef1fb"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/diaryx-org/fig/releases/download/v7.1.0/fig-linux-aarch64.tar.gz"
-      sha256 "f381e52c6dda757176df3feb8fc1576650b6ff40649e4dfc270d3f54cb93e37e"
+      url "https://github.com/diaryx-org/fig/releases/download/v7.1.1/fig-linux-aarch64.tar.gz"
+      sha256 "dc3941cd0b94bc688d219fce242b8f27bd6ee6a69574c21d30a217fbf885b56e"
     end
     on_intel do
-      url "https://github.com/diaryx-org/fig/releases/download/v7.1.0/fig-linux-x86_64.tar.gz"
-      sha256 "8874c0ae0efd392506a3e09c204c30d284d954f1d65078e01c537bc7c5a9ec66"
+      url "https://github.com/diaryx-org/fig/releases/download/v7.1.1/fig-linux-x86_64.tar.gz"
+      sha256 "2a4d7fa3b47a0717963d010739bacb2afa5f42242c9c3235facb815c839c6f31"
     end
   end
 
